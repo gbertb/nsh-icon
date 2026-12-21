@@ -8,7 +8,7 @@ the sets it adds are downloaded and built.
 | --- | --- | ---: | --- | --- | --- |
 | [Lucide](https://lucide.dev) 1.43.0 | `nsh-icon-lucide` | 1,818 | one | `Lucide::Search` | `import { Search } from "nsh-icon-lucide"` |
 | [Heroicons](https://heroicons.com) 2.2.0 | `nsh-icon-heroicons` | 1,288 | outline, solid, mini, micro | `Heroicons::MagnifyingGlass` | `"nsh-icon-heroicons"` |
-| [Tabler Icons](https://tabler.io/icons) 3.53.0 | `nsh-icon-tabler` | 6,563 | outline, filled | `Tabler::Search` | `"nsh-icon-tabler"` |
+| [Tabler Icons](https://tabler.io/icons) 3.61.0 | `nsh-icon-tabler` | 7,027 | outline, filled | `Tabler::Search` | `"nsh-icon-tabler"` |
 | [Phosphor](https://phosphoricons.com) 2.1.1 | `nsh-icon-phosphor` | 9,072 | 6 weights | `Phosphor::MagnifyingGlass` | `"nsh-icon-phosphor"` |
 | [Remix Icon](https://remixicon.com) 4.8.0 | `nsh-icon-remix` | 3,188 | line, fill | `Remix::SearchLine` | `"nsh-icon-remix"` |
 | [Wonder Icons](https://wonder.design/icons) 0.1.2 | `nsh-icon-wonder` | 999 | 24, 20 and 16px drawings | `Wonder::Search` | `"nsh-icon-wonder"` |
