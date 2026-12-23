@@ -22,10 +22,11 @@ categories = ["gui"]
 
 [workspace.dependencies]
 nsh-icon = { version = "0.2.5", path = "." }
-# Any NSH from 0.7 on: an app on a later NSH builds these crates as they are, with no new release.
-nsh-core = ">=0.7"
-nsh-engine = { version = ">=0.7", default-features = false }
-nsh-testing = { version = ">=0.7", default-features = false }
+# Capped below the next NSH minor. Without a cap, a new NSH release is picked here at once, while an app on an older
+# NSH keeps its own nsh-core, and the two do not compile together. Raise the cap when upgrading NSH.
+nsh-core = ">=0.7, <0.12"
+nsh-engine = { version = ">=0.7, <0.12", default-features = false }
+nsh-testing = { version = ">=0.7, <0.12", default-features = false }
 
 [lib]
 name = "nsh_icon"
